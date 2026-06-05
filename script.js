@@ -31,7 +31,7 @@ ScrollTrigger.refresh();
 }
 init();
 
-
+// cursor logic \\
 const main = document.querySelector(".main");
 const cursor = document.querySelector(".cursor");
 main.addEventListener("mousemove", (e) => {
@@ -41,6 +41,7 @@ main.addEventListener("mousemove", (e) => {
     })
 })
 
+// video logic \\
 const video = document.querySelector(".page1 .video-div video");
 video.addEventListener("mouseenter", () => {
     cursor.innerHTML = "soundOn";
